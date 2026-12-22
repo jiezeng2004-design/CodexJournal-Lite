@@ -1,7 +1,7 @@
 # CodexJournal-Lite
 
 [![npm](https://img.shields.io/npm/v/codexjournal-lite)](https://npmjs.com/package/codexjournal-lite)
-[![CI](https://github.com/jiezeng2004-design/CodexJournal-Lite/actions/workflows/ci.yml/badge.svg)](https://github.com/jiezeng2004-design/CodexJournal-Lite/actions/workflows/ci.yml)
+[![CI](https://github.com/yistar04/CodexJournal-Lite/actions/workflows/ci.yml/badge.svg)](https://github.com/yistar04/CodexJournal-Lite/actions/workflows/ci.yml)
 [![OS: ubuntu / macos / windows](https://img.shields.io/badge/os-ubuntu%20%2F%20macos%20%2F%20windows-brightgreen.svg)](.github/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Node >= 18](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](package.json)
@@ -160,7 +160,7 @@ CODEXJOURNAL_ROOT
 ## Fresh clone verification
 
 ```bash
-git clone https://github.com/jiezeng2004-design/CodexJournal-Lite.git
+git clone https://github.com/yistar04/CodexJournal-Lite.git
 cd CodexJournal-Lite
 npm run verify:fresh
 ```
