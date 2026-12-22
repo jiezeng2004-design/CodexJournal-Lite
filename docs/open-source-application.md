@@ -13,7 +13,7 @@ turns local AI coding session logs from multiple sources into a searchable
 private work journal. It is local-first by design: no upload, no telemetry, no
 external service calls, and no third-party npm dependencies.
 
-Repository: https://github.com/jiezeng2004-design/CodexJournal-Lite
+Repository: https://github.com/yistar04/CodexJournal-Lite
 
 npm package: https://www.npmjs.com/package/codexjournal-lite
 
@@ -21,7 +21,7 @@ Current package version: `1.4.3`
 
 Package status: published on npm registry
 
-Latest GitHub Release: https://github.com/jiezeng2004-design/CodexJournal-Lite/releases/tag/v1.4.3
+Latest GitHub Release: https://github.com/yistar04/CodexJournal-Lite/releases/tag/v1.4.3
 
 License: MIT
 
@@ -140,7 +140,7 @@ From a fresh clone:
 
 ```bash
 # Cross-platform (Windows / macOS / Linux)
-git clone https://github.com/jiezeng2004-design/CodexJournal-Lite.git
+git clone https://github.com/yistar04/CodexJournal-Lite.git
 cd CodexJournal-Lite
 npm run verify:fresh
 npm run test:sources

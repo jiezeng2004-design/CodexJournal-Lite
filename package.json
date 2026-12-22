@@ -54,12 +54,12 @@
   "author": "CodexJournal-Lite contributors",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jiezeng2004-design/CodexJournal-Lite.git"
+    "url": "git+https://github.com/yistar04/CodexJournal-Lite.git"
   },
   "bugs": {
-    "url": "https://github.com/jiezeng2004-design/CodexJournal-Lite/issues"
+    "url": "https://github.com/yistar04/CodexJournal-Lite/issues"
   },
-  "homepage": "https://github.com/jiezeng2004-design/CodexJournal-Lite#readme",
+  "homepage": "https://github.com/yistar04/CodexJournal-Lite#readme",
   "keywords": [
     "codex",
     "claude-code",
